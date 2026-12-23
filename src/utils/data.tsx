@@ -240,7 +240,14 @@ export const timelineElements = [
     date: '2025 - 2026',
     icon: 'work',
     color: 'purple',
-    tech: ['JavaScript', 'Shopify Liquid', 'Convert.com', 'A/B Testing', 'HTML', 'CSS'],
+    tech: [
+      'JavaScript',
+      'Shopify Liquid',
+      'Convert.com',
+      'A/B Testing',
+      'HTML',
+      'CSS',
+    ],
   },
 
   //  Personal Projects and Skills Development
@@ -308,7 +315,7 @@ export const resumeData: ResumeData = {
   name: 'Mark Phillip Las Piñas',
   role: 'Frontend Developer / CRO Developer',
   summary:
-    'Frontend Developer with 10+ years of experience delivering responsive, production-ready web experiences across Shopify, WordPress, and modern JavaScript environments. Strong background in frontend development, Shopify Liquid, and CRO/A/B testing, with experience turning designs, business requirements, and experimentation hypotheses into reliable implementations. Skilled in working with complex and dynamic websites while maintaining clean, scalable, and cross-browser compatible code.',
+    'Web Developer with 10+ years of experience delivering responsive, production-ready web experiences across Shopify, WordPress, and modern JavaScript environments. Strong background in frontend development, Shopify Liquid, and CRO/A/B testing, with experience turning designs, business requirements, and experimentation hypotheses into reliable implementations. Skilled in working with complex and dynamic websites while maintaining clean, scalable, and cross-browser compatible code.',
   location: 'Bislig City, Philippines',
   email: 'mpclaspinas@gmail.com',
   pdfUrl: '/resume.pdf',
@@ -345,7 +352,7 @@ export const resumeData: ResumeData = {
     {
       id: nanoid(),
       title: 'Freelance Web Developer',
-      company: 'Upwork | Remote',
+      company: 'Freelance | Remote',
       date: '2024 - Present',
       responsibilities: [
         'Build and optimize web applications using React.js and WordPress.',
@@ -356,7 +363,7 @@ export const resumeData: ResumeData = {
     },
     {
       id: nanoid(),
-      title: 'Frontend Developer',
+      title: 'Web Developer',
       company: 'Dash10 Manage Services | Davao, Philippines',
       date: '2017 - 2024',
       responsibilities: [
